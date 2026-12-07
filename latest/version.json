@@ -1,10 +1,10 @@
 {
-  "version": "2.17.0",
-  "built": "2026-12-04T16:44:08.221Z",
-  "sha256": "b476709964b2ff78",
-  "bytes": 125881,
+  "version": "2.18.0",
+  "built": "2026-12-07T10:12:08.189Z",
+  "sha256": "359ed0d43a108a37",
+  "bytes": 127793,
   "integrity": {
-    "shx-ui.css": "sha384-MNlfYg/wBIr2AFc69mn8pkKIbpRhfXMWOa4zSKrw7mWNbHW60m+Qp3ep2Srv3Bgt",
-    "shx-ui.min.css": "sha384-2YG87+pz42TGaM7srFmpVtTeChrmffVATfSZsrE6PYhGORDtuznBadqFljmz+A7z"
+    "shx-ui.css": "sha384-4NVK+mN/UGtNXQjFLTrnP9K+S4DLc1hsNKFjtz0vc5ozCnEzcEEdEXUfT2jyZq/P",
+    "shx-ui.min.css": "sha384-W1TxcDf24qUKU9Nbk65yg3oj5SWupXRreIbRek2k4QGgeun/eTZIf8fIayHP/JkS"
   }
 }
