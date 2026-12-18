@@ -1,0 +1,10 @@
+{
+  "version": "2.20.0",
+  "built": "2026-12-18T13:48:10.202Z",
+  "sha256": "d72b9af374907d61",
+  "bytes": 145846,
+  "integrity": {
+    "shx-ui.css": "sha384-OdoELWjmcfNi+ql0j1C1jXIlkbBZOihIhU1fORoLwKYGdRkLkMe9G/MPCMzcecVy",
+    "shx-ui.min.css": "sha384-kXbdnAgMDlsnrNQFTpzVPZ6cb8x/jc2ZFmZYsjKa45gx2bMJ5tNmtD1aKEWhne8D"
+  }
+}
