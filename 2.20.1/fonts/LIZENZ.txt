@@ -1,0 +1,17 @@
+Schriften des Dokument-Stils (shx-dokument.css)
+
+DM Sans
+  Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
+  Dateien: dm-sans-latin.woff2, dm-sans-latin-ext.woff2
+
+Instrument Serif (normal und kursiv)
+  Copyright 2022 The Instrument Serif Project Authors (https://github.com/Instrument/instrument-serif)
+  Dateien: instrument-serif-latin.woff2, instrument-serif-latin-ext.woff2,
+           instrument-serif-kursiv-latin.woff2, instrument-serif-kursiv-latin-ext.woff2
+
+Beide stehen unter der SIL Open Font License, Version 1.1:
+  https://openfontlicense.org/open-font-license-official-text/
+
+Die Dateien sind unverändert übernommene Teilmengen (latin, latin-ext), wie sie
+auch www.shx-solutions.com selbst ausliefert. Copyright und Lizenzverweis stehen
+zusätzlich in der Namenstabelle jeder Datei.
